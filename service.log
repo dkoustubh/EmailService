@@ -1,0 +1,24 @@
+2026-01-08 09:20:29.220 | INFO     | __main__:main:14 - Starting Stacker Watchdog Service...
+2026-01-08 09:20:29.220 | INFO     | modules.stacker_monitor:connect:31 - Using MOCK PLC connection.
+2026-01-08 09:20:29.220 | INFO     | modules.gsm_modem:connect:15 - Connecting to GSM Modem at /dev/tty.usbserial...
+2026-01-08 09:20:29.220 | ERROR    | modules.gsm_modem:connect:27 - Failed to connect to GSM Modem: [Errno 2] could not open port /dev/tty.usbserial: [Errno 2] No such file or directory: '/dev/tty.usbserial'
+2026-01-08 09:20:29.220 | INFO     | __main__:main:30 - Service initialized. Monitoring loop started.
+2026-01-08 09:20:29.220 | DEBUG    | __main__:main:36 - Current Stacker Mode: AUTO
+2026-01-08 09:20:31.221 | DEBUG    | __main__:main:36 - Current Stacker Mode: AUTO
+2026-01-08 09:20:33.222 | DEBUG    | __main__:main:36 - Current Stacker Mode: AUTO
+2026-01-08 09:20:35.223 | DEBUG    | __main__:main:36 - Current Stacker Mode: AUTO
+2026-01-08 09:20:37.227 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:37.227 | WARNING  | __main__:main:39 - DETECTED CHANGE: AUTO -> MANUAL
+2026-01-08 09:20:37.227 | INFO     | modules.gsm_modem:connect:15 - Connecting to GSM Modem at /dev/tty.usbserial...
+2026-01-08 09:20:37.227 | ERROR    | modules.gsm_modem:connect:27 - Failed to connect to GSM Modem: [Errno 2] could not open port /dev/tty.usbserial: [Errno 2] No such file or directory: '/dev/tty.usbserial'
+2026-01-08 09:20:37.227 | ERROR    | modules.gsm_modem:send_sms:45 - Cannot send SMS: Modem not connected.
+2026-01-08 09:20:37.227 | ERROR    | __main__:main:48 - Failed to send alert to +919999999999
+2026-01-08 09:20:39.233 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:41.237 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:43.239 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:45.245 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:47.250 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:49.255 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:51.256 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:53.261 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL
+2026-01-08 09:20:55.264 | DEBUG    | __main__:main:36 - Current Stacker Mode: MANUAL

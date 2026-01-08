@@ -1,0 +1,5 @@
+pyserial
+pymodbus
+python-dotenv
+loguru
+pyttsx3
